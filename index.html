@@ -154,11 +154,11 @@
       <section class="gallery-section" id="artwork-gallery">
         <span class="gallery-badge">Section B &bull; Traditional Media</span>
         <h2>Artwork &amp; Visual Studies</h2>
-        <p class="gallery-subtitle">Observational studies exploring value, texture, positive/negative space, and line work.</p>
+        <p class="gallery-subtitle">Observational studies exploring value, texture, positive/negative space, and line work. Click any piece to view full size.</p>
 
         <div class="gallery-grid artwork-grid">
           <article class="project-item">
-            <img src="IMG_6860%202.jpeg" alt="Feline Stippling Study">
+            <img src="IMG_6860%202.jpeg" alt="Feline Stippling Study" class="lightbox-trigger">
             <div class="project-info">
               <h3>Feline Stippling Study</h3>
               <p>Ink stippling and high-contrast shadow exploration.</p>
@@ -166,7 +166,7 @@
           </article>
 
           <article class="project-item">
-            <img src="IMG_6861.jpeg" alt="Figure & Movement Ink Study">
+            <img src="IMG_6861.jpeg" alt="Figure & Movement Ink Study" class="lightbox-trigger">
             <div class="project-info">
               <h3>Figure &amp; Movement Ink Study</h3>
               <p>Expressive silhouette and stippled ink figure composition.</p>
@@ -174,7 +174,7 @@
           </article>
 
           <article class="project-item">
-            <img src="IMG_6862%202.jpeg" alt="Inverted Contrast Composition">
+            <img src="IMG_6862%202.jpeg" alt="Inverted Contrast Composition" class="lightbox-trigger">
             <div class="project-info">
               <h3>Inverted Contrast Composition</h3>
               <p>Positive and negative space exploration in black and white ink.</p>
@@ -182,7 +182,7 @@
           </article>
 
           <article class="project-item">
-            <img src="IMG_6863%202.jpeg" alt="Dynamic Silhouette Study">
+            <img src="IMG_6863%202.jpeg" alt="Dynamic Silhouette Study" class="lightbox-trigger">
             <div class="project-info">
               <h3>Dynamic Silhouette Study</h3>
               <p>Gestural ink brushwork capturing motion and form.</p>
@@ -190,7 +190,7 @@
           </article>
 
           <article class="project-item">
-            <img src="IMG_6864%202.jpeg" alt="Expressive Portrait Study">
+            <img src="IMG_6864%202.jpeg" alt="Expressive Portrait Study" class="lightbox-trigger">
             <div class="project-info">
               <h3>Expressive Portrait Study</h3>
               <p>High-contrast ink portrait blending solid shadow shapes with stippled edge transitions.</p>
@@ -246,6 +246,53 @@
   <footer>
     <p>Created for Intro to Web Design &bull; Michigan State University &bull; 2026</p>
   </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="art-lightbox" class="lightbox-modal" aria-hidden="true">
+    <button type="button" class="lightbox-close" aria-label="Close full image">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script>
+    const lightbox = document.getElementById("art-lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCaption = document.getElementById("lightbox-caption");
+    const closeBtn = document.querySelector(".lightbox-close");
+    const triggers = document.querySelectorAll(".lightbox-trigger");
+
+    triggers.forEach((img) => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = img.alt;
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      lightboxImg.src = "";
+    }
+
+    closeBtn.addEventListener("click", closeLightbox);
+
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lightbox.classList.contains("open")) {
+        closeLightbox();
+      }
+    });
+  </script>
 
 </body>
 </html>
