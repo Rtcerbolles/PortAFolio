@@ -298,6 +298,52 @@ nav {
   margin-bottom: 24px;
 }
 
+/* Figma Section: 60% Interactive Prototype (Left) + 40% Two Images (Right) */
+.figma-showcase {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.figma-embed-card {
+  background-color: #f8f9fa;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  min-height: 450px;
+  display: flex;
+}
+
+.figma-embed-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 450px;
+  border: 0;
+  display: block;
+}
+
+.figma-side-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  justify-content: space-between;
+}
+
+.figma-side-stack .project-item {
+  flex: 1;
+}
+
+.figma-side-stack .project-item img {
+  height: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background-color: #f8f9fa;
+  padding: 10px;
+  border-bottom: none;
+  cursor: zoom-in;
+}
+
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -326,16 +372,6 @@ nav {
   display: block;
   background-color: #eaeced;
   border-bottom: 1px solid #d1d5db;
-}
-
-/* Figma Creations: Full image contained with no text below */
-.figma-grid .project-item img {
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  background-color: #f8f9fa;
-  padding: 10px;
-  border-bottom: none;
-  cursor: zoom-in;
 }
 
 /* Artwork: Portrait framing with no text below */
@@ -423,7 +459,8 @@ footer {
 
 @media (max-width: 850px) {
   .hero-grid,
-  .discipline-grid {
+  .discipline-grid,
+  .figma-showcase {
     grid-template-columns: 1fr;
   }
 
