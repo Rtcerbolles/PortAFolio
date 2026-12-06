@@ -158,43 +158,27 @@
 
         <div class="gallery-grid artwork-grid">
           <article class="project-item">
-            <img src="IMG_6860%202.jpeg" alt="Feline Stippling Study" class="lightbox-trigger">
-            <div class="project-info">
-              <h3>Feline Stippling Study</h3>
-              <p>Ink stippling and high-contrast shadow exploration.</p>
-            </div>
+            <img src="IMG_3044%202.jpeg" alt="Giraffe Cross-Hatching Study" class="lightbox-trigger">
           </article>
 
           <article class="project-item">
-            <img src="IMG_6861.jpeg" alt="Figure & Movement Ink Study" class="lightbox-trigger">
-            <div class="project-info">
-              <h3>Figure &amp; Movement Ink Study</h3>
-              <p>Expressive silhouette and stippled ink figure composition.</p>
-            </div>
+            <img src="IMG_6860%202.jpeg" alt="Feline Stippling Study" class="lightbox-trigger">
+          </article>
+
+          <article class="project-item">
+            <img src="IMG_6861.jpeg" alt="Figure &amp; Movement Ink Study" class="lightbox-trigger">
           </article>
 
           <article class="project-item">
             <img src="IMG_6862%202.jpeg" alt="Inverted Contrast Composition" class="lightbox-trigger">
-            <div class="project-info">
-              <h3>Inverted Contrast Composition</h3>
-              <p>Positive and negative space exploration in black and white ink.</p>
-            </div>
           </article>
 
           <article class="project-item">
             <img src="IMG_6863%202.jpeg" alt="Dynamic Silhouette Study" class="lightbox-trigger">
-            <div class="project-info">
-              <h3>Dynamic Silhouette Study</h3>
-              <p>Gestural ink brushwork capturing motion and form.</p>
-            </div>
           </article>
 
           <article class="project-item">
             <img src="IMG_6864%202.jpeg" alt="Expressive Portrait Study" class="lightbox-trigger">
-            <div class="project-info">
-              <h3>Expressive Portrait Study</h3>
-              <p>High-contrast ink portrait blending solid shadow shapes with stippled edge transitions.</p>
-            </div>
           </article>
         </div>
       </section>
@@ -252,14 +236,12 @@
     <button type="button" class="lightbox-close" aria-label="Close full image">&times;</button>
     <div class="lightbox-content">
       <img id="lightbox-img" src="" alt="">
-      <p id="lightbox-caption"></p>
     </div>
   </div>
 
   <script>
     const lightbox = document.getElementById("art-lightbox");
     const lightboxImg = document.getElementById("lightbox-img");
-    const lightboxCaption = document.getElementById("lightbox-caption");
     const closeBtn = document.querySelector(".lightbox-close");
     const triggers = document.querySelectorAll(".lightbox-trigger");
 
@@ -267,7 +249,6 @@
       img.addEventListener("click", () => {
         lightboxImg.src = img.src;
         lightboxImg.alt = img.alt;
-        lightboxCaption.textContent = img.alt;
         lightbox.classList.add("open");
         lightbox.setAttribute("aria-hidden", "false");
       });
