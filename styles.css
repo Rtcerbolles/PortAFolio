@@ -150,7 +150,7 @@ nav {
   width: 120px;
   height: 120px;
   object-fit: cover;
-  object-position: top;
+  object-position: center 20%;
   border-radius: 10px;
   border: 2px solid #ffffff;
   background-color: #cbd5e1;
@@ -309,6 +309,8 @@ nav {
   border: 1px solid #d1d5db;
   border-radius: 8px;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
   transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
@@ -324,6 +326,14 @@ nav {
   display: block;
   background-color: #eaeced;
   border-bottom: 1px solid #d1d5db;
+}
+
+/* Portrait framing for vertical artwork pieces so nothing gets cropped */
+.artwork-grid .project-item img {
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background-color: #f8f9fa;
+  padding: 10px;
 }
 
 .project-info {
