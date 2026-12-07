@@ -355,6 +355,10 @@ nav {
   gap: 22px;
 }
 
+.illustrator-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .project-item {
   background-color: #ffffff;
   border: 1px solid #d1d5db;
@@ -424,7 +428,8 @@ footer {
   .hero-grid,
   .discipline-grid,
   .figma-showcase,
-  .gallery-grid {
+  .gallery-grid,
+  .illustrator-grid {
     grid-template-columns: 1fr;
   }
 
