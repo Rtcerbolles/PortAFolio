@@ -45,6 +45,7 @@ nav {
   list-style: none;
   display: flex;
   gap: 22px;
+  flex-wrap: wrap;
 }
 
 .nav-links a {
@@ -195,14 +196,26 @@ nav {
   margin-bottom: 4px;
 }
 
-.about-link {
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #cbd5e1;
+}
+
+.about-link,
+.about-email-link {
   color: #215794;
   font-weight: 700;
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 
-.about-link:hover {
+.about-link:hover,
+.about-email-link:hover {
   text-decoration: underline;
 }
 
@@ -312,41 +325,54 @@ nav {
 }
 
 .figma-embed-card {
-  background-color: #f8f9fa;
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
   border-radius: 8px;
   overflow: hidden;
   display: flex;
+  flex-direction: column;
 }
 
-.figma-embed-card iframe {
+.figma-iframe-wrap {
+  flex: 1;
+  min-height: 290px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.figma-iframe-wrap iframe {
   width: 100%;
   height: 100%;
-  min-height: 330px;
+  min-height: 290px;
   border: 0;
   display: block;
 }
 
 .figma-photo-card {
   display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+}
+
+.figma-img-wrap {
+  flex: 1;
+  display: flex;
   align-items: center;
   justify-content: center;
   background-color: #f8f9fa;
+  border-bottom: 1px solid #d1d5db;
+  padding: 8px;
+  min-height: 290px;
 }
 
-.figma-photo-card img {
+.figma-img-wrap img {
   width: 100%;
   height: 100%;
-  aspect-ratio: 3 / 4;
+  max-height: 274px;
   object-fit: contain;
-  background-color: #f8f9fa;
-  padding: 6px;
+  background-color: transparent;
   border-bottom: none;
-}
-
-.figma-wide-card img {
-  aspect-ratio: auto;
-  max-height: 340px;
 }
 
 .gallery-grid {
@@ -366,12 +392,6 @@ nav {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
-}
-
-.project-item:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
 }
 
 .project-item img {
@@ -391,28 +411,88 @@ nav {
   border-bottom: none;
 }
 
-.illustrator-media-card img {
-  height: 100%;
+.illustrator-img-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border-bottom: 1px solid #d1d5db;
+  padding: 12px;
+}
+
+.illustrator-img-wrap img {
+  width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: contain;
   background-color: #ffffff;
-  padding: 10px;
   border-bottom: none;
 }
 
 .project-info {
-  padding: 16px;
+  padding: 14px 16px;
 }
 
 .project-info h3 {
-  font-size: 1.08rem;
+  font-size: 1.02rem;
   color: #111827;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .project-info p {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: #4b5563;
+  line-height: 1.45;
+}
+
+/* Contact Section */
+.contact-section {
+  background-color: #215794;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  scroll-margin-top: 76px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section .gallery-badge {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.contact-content {
+  max-width: 60ch;
+}
+
+.contact-content h2 {
+  font-size: 1.65rem;
+  margin-bottom: 8px;
+}
+
+.contact-content p {
+  font-size: 0.98rem;
+  color: #f3f4f6;
+}
+
+.contact-btn-primary {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #215794;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 14px 26px;
+  border-radius: 8px;
+  font-size: 0.98rem;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.contact-btn-primary:hover {
+  background-color: #f3f4f6;
+  transform: translateY(-2px);
 }
 
 footer {
@@ -422,6 +502,16 @@ footer {
   font-size: 0.9rem;
   border-top: 1px solid #d1d5db;
   background-color: #ffffff;
+}
+
+footer a {
+  color: #215794;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 850px) {
@@ -441,7 +531,8 @@ footer {
     font-size: 1.85rem;
   }
 
-  .gallery-section {
+  .gallery-section,
+  .contact-section {
     padding: 22px;
   }
 }
