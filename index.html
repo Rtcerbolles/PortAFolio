@@ -113,7 +113,7 @@
       <section class="gallery-section" id="figma-gallery">
         <span class="gallery-badge">Section A &bull; UI/UX</span>
         <h2>Figma Creations</h2>
-        <p class="gallery-subtitle">Click inside the interactive prototype to test screen transitions, or select the Habitat for Humanity homepage redesign and portfolio wireframe to view full size.</p>
+        <p class="gallery-subtitle">Click inside the interactive prototype to test screen transitions, alongside the Habitat for Humanity homepage redesign and portfolio wireframe.</p>
 
         <div class="figma-showcase">
           <div class="figma-embed-card">
@@ -125,11 +125,11 @@
           </div>
 
           <article class="project-item figma-photo-card figma-wide-card">
-            <img src="IMG_9374 2.jpeg" alt="Habitat for Humanity Website Homepage Redesign" class="lightbox-trigger">
+            <img src="IMG_9374 2.jpeg" alt="Habitat for Humanity Website Homepage Redesign">
           </article>
 
           <article class="project-item figma-photo-card">
-            <img src="IMG_6888 2.jpeg" alt="Portfolio Grid Layout Wireframe" class="lightbox-trigger">
+            <img src="IMG_6888 2.jpeg" alt="Portfolio Grid Layout Wireframe">
           </article>
         </div>
       </section>
@@ -137,31 +137,31 @@
       <section class="gallery-section" id="artwork-gallery">
         <span class="gallery-badge">Section B &bull; Traditional Media</span>
         <h2>Artwork &amp; Visual Studies</h2>
-        <p class="gallery-subtitle">Six observational studies focusing on texture, line weight, stippling, and positive/negative space. Click any piece to inspect full size.</p>
+        <p class="gallery-subtitle">Six observational studies focusing on texture, line weight, stippling, and positive/negative space.</p>
 
         <div class="gallery-grid artwork-grid">
           <article class="project-item">
-            <img src="IMG_3044 2.jpeg" alt="Giraffe Cross-Hatching Study" class="lightbox-trigger">
+            <img src="IMG_3044 2.jpeg" alt="Giraffe Cross-Hatching Study">
           </article>
 
           <article class="project-item">
-            <img src="IMG_6860 2.jpeg" alt="Feline Stippling Study" class="lightbox-trigger">
+            <img src="IMG_6860 2.jpeg" alt="Feline Stippling Study">
           </article>
 
           <article class="project-item">
-            <img src="IMG_6861.jpeg" alt="Figure and Movement Ink Study" class="lightbox-trigger">
+            <img src="IMG_6861.jpeg" alt="Figure and Movement Ink Study">
           </article>
 
           <article class="project-item">
-            <img src="IMG_6862 2.jpeg" alt="Inverted Contrast Composition" class="lightbox-trigger">
+            <img src="IMG_6862 2.jpeg" alt="Inverted Contrast Composition">
           </article>
 
           <article class="project-item">
-            <img src="IMG_6863 2.jpeg" alt="Dynamic Silhouette Ink Study" class="lightbox-trigger">
+            <img src="IMG_6863 2.jpeg" alt="Dynamic Silhouette Ink Study">
           </article>
 
           <article class="project-item">
-            <img src="IMG_6864 2.jpeg" alt="Expressive Portrait Ink Study" class="lightbox-trigger">
+            <img src="IMG_6864 2.jpeg" alt="Expressive Portrait Ink Study">
           </article>
         </div>
       </section>
@@ -169,15 +169,15 @@
       <section class="gallery-section" id="illustrator-gallery">
         <span class="gallery-badge">Section C &bull; Vector &amp; Motion</span>
         <h2>Adobe Illustrator</h2>
-        <p class="gallery-subtitle">Animated composite illustration and custom Habitat for Humanity tree emblem built in Adobe Illustrator. Click either piece to view full size.</p>
+        <p class="gallery-subtitle">Animated composite illustration and custom Habitat for Humanity tree emblem built in Adobe Illustrator.</p>
 
         <div class="gallery-grid illustrator-grid">
           <article class="project-item illustrator-media-card">
-            <img src="Cerbolles.gif?v=2" alt="Animated Winged Pig Landscape Composition" class="lightbox-trigger">
+            <img src="Cerbolles.gif?v=2" alt="Animated Winged Pig Landscape Composition">
           </article>
 
           <article class="project-item illustrator-media-card">
-            <img src="IMG_1245 2.jpg" alt="Habitat for Humanity Tree Vector Emblem" class="lightbox-trigger">
+            <img src="IMG_1245 2.jpg" alt="Habitat for Humanity Tree Vector Emblem">
           </article>
 
           <article class="project-item">
@@ -199,49 +199,6 @@
   <footer>
     <p>UX &amp; Graphic Design Portfolio &bull; Michigan State University &bull; 2026</p>
   </footer>
-
-  <div id="art-lightbox" class="lightbox-modal" aria-hidden="true">
-    <button type="button" class="lightbox-close" aria-label="Close full image">&times;</button>
-    <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="">
-    </div>
-  </div>
-
-  <script>
-    const lightbox = document.getElementById("art-lightbox");
-    const lightboxImg = document.getElementById("lightbox-img");
-    const closeBtn = document.querySelector(".lightbox-close");
-    const triggers = document.querySelectorAll(".lightbox-trigger");
-
-    triggers.forEach((img) => {
-      img.addEventListener("click", () => {
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        lightbox.classList.add("open");
-        lightbox.setAttribute("aria-hidden", "false");
-      });
-    });
-
-    function closeLightbox() {
-      lightbox.classList.remove("open");
-      lightbox.setAttribute("aria-hidden", "true");
-      lightboxImg.src = "";
-    }
-
-    closeBtn.addEventListener("click", closeLightbox);
-
-    lightbox.addEventListener("click", (e) => {
-      if (e.target === lightbox) {
-        closeLightbox();
-      }
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && lightbox.classList.contains("open")) {
-        closeLightbox();
-      }
-    });
-  </script>
 
 </body>
 </html>
