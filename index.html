@@ -16,6 +16,7 @@
         <li><a href="#about">About Me</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </nav>
@@ -58,7 +59,10 @@
           </ul>
         </div>
 
-        <a href="#gallery" class="about-link">Browse Selected Work &darr;</a>
+        <div class="about-actions">
+          <a href="#gallery" class="about-link">Browse Selected Work &darr;</a>
+          <a href="mailto:Cerbolle@msu.edu" class="about-email-link">Cerbolle@msu.edu</a>
+        </div>
       </aside>
 
     </section>
@@ -117,19 +121,37 @@
 
         <div class="figma-showcase">
           <div class="figma-embed-card">
-            <iframe
-              src="https://embed.figma.com/proto/vwuxUkILOZRS2rsG43TOp4/Untitled?scaling=contain&content-scaling=fixed&page-id=0%3A1&node-id=2-21&starting-point-node-id=2%3A21&embed-host=share"
-              title="Interactive Figma UI Prototype"
-              allowfullscreen
-            ></iframe>
+            <div class="figma-iframe-wrap">
+              <iframe
+                src="https://embed.figma.com/proto/vwuxUkILOZRS2rsG43TOp4/Untitled?scaling=contain&content-scaling=fixed&page-id=0%3A1&node-id=2-21&starting-point-node-id=2%3A21&embed-host=share"
+                title="Interactive Figma UI Prototype"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="project-info">
+              <h3>Interactive UI Prototype</h3>
+              <p>Clickable user flow designed in Figma to test clear navigation hierarchy and screen transitions.</p>
+            </div>
           </div>
 
           <article class="project-item figma-photo-card figma-wide-card">
-            <img src="IMG_9374 2.jpeg" alt="Habitat for Humanity Website Homepage Redesign">
+            <div class="figma-img-wrap">
+              <img src="IMG_9374 2.jpeg" alt="Habitat for Humanity Website Homepage Redesign">
+            </div>
+            <div class="project-info">
+              <h3>Habitat for Humanity Redesign</h3>
+              <p>Streamlined donation, volunteer, and local ZIP-code search actions into a visual-first homepage.</p>
+            </div>
           </article>
 
           <article class="project-item figma-photo-card">
-            <img src="IMG_6888 2.jpeg" alt="Portfolio Grid Layout Wireframe">
+            <div class="figma-img-wrap">
+              <img src="IMG_6888 2.jpeg" alt="Portfolio Grid Layout Wireframe">
+            </div>
+            <div class="project-info">
+              <h3>Portfolio Wireframe</h3>
+              <p>Low-fidelity structural grid establishing content hierarchy before front-end development.</p>
+            </div>
           </article>
         </div>
       </section>
@@ -173,20 +195,46 @@
 
         <div class="gallery-grid illustrator-grid">
           <article class="project-item illustrator-media-card">
-            <img src="Cerbolles.gif?v=2" alt="Animated Winged Pig Landscape Composition">
+            <div class="illustrator-img-wrap">
+              <img src="Cerbolles.gif?v=2" alt="Animated Winged Pig Landscape Composition">
+            </div>
+            <div class="project-info">
+              <h3>Surreal Landscape Animation</h3>
+              <p>Frame-by-frame motion composite combining layered cutouts, atmospheric color grading, and looping movement.</p>
+            </div>
           </article>
 
           <article class="project-item illustrator-media-card">
-            <img src="IMG_1245 2.jpg" alt="Habitat for Humanity Tree Vector Emblem">
+            <div class="illustrator-img-wrap">
+              <img src="IMG_1245 2.jpg" alt="Habitat for Humanity Tree Vector Emblem">
+            </div>
+            <div class="project-info">
+              <h3>Habitat for Humanity Emblem</h3>
+              <p>Geometric vector mark integrating negative-space roofline architecture into an organic canopy silhouette.</p>
+            </div>
           </article>
         </div>
       </section>
 
     </div>
+
+    <section class="contact-section" id="contact" aria-label="Contact Me">
+      <div class="contact-content">
+        <span class="gallery-badge">Get In Touch</span>
+        <h2>Contact Me</h2>
+        <p>
+          Interested in collaborating, discussing UX &amp; graphic design opportunities, or learning more about my projects? Reach out directly via email.
+        </p>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:Cerbolle@msu.edu" class="contact-btn-primary">Email: Cerbolle@msu.edu</a>
+      </div>
+    </section>
+
   </main>
 
   <footer>
-    <p>UX &amp; Graphic Design Portfolio &bull; Michigan State University &bull; 2026</p>
+    <p>UX &amp; Graphic Design Portfolio &bull; Michigan State University &bull; 2026 &bull; <a href="mailto:Cerbolle@msu.edu">Cerbolle@msu.edu</a></p>
   </footer>
 
 </body>
