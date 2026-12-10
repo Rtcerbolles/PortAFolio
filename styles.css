@@ -149,6 +149,7 @@ nav {
 .about-header {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 16px;
   margin-bottom: 16px;
 }
@@ -206,7 +207,37 @@ nav {
   border-top: 1px solid #cbd5e1;
 }
 
-.about-link,
+.resume-thumb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #215794;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.resume-thumb-link:hover span {
+  text-decoration: underline;
+}
+
+.resume-thumb {
+  width: 46px;
+  height: 60px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 5px;
+  border: 1px solid #9ca3af;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.resume-thumb-link:hover .resume-thumb {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
 .about-email-link {
   color: #215794;
   font-weight: 700;
@@ -214,7 +245,6 @@ nav {
   font-size: 0.9rem;
 }
 
-.about-link:hover,
 .about-email-link:hover {
   text-decoration: underline;
 }
@@ -240,6 +270,7 @@ nav {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .discipline-header {
@@ -391,6 +422,13 @@ nav {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-item:hover,
+.discipline-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
 }
 
 .project-item img {
@@ -491,6 +529,17 @@ nav {
 .contact-btn-primary:hover {
   background-color: #f3f4f6;
   transform: translateY(-2px);
+}
+
+.nav-links a:focus-visible,
+.cta-button:focus-visible,
+.resume-thumb-link:focus-visible,
+.about-email-link:focus-visible,
+.card-jump-link:focus-visible,
+.contact-btn-primary:focus-visible,
+footer a:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
 }
 
 footer {
